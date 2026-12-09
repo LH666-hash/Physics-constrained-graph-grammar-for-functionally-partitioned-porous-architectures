@@ -1,10 +1,16 @@
 # PC-AEGG
 
-Physics-constrained graph grammar for functionally partitioned porous architectures
+Physics-constrained attribute-embedded graph grammar for generating open capillary structures
 
-We provide the PC-AEGG implementation, case configurations and analysis scripts accompanying our study. The data are deposited in Zenodo record 23696832. During peer review, both repositories remain private; we provide the Zenodo read-only review link with the submission.
+# Physics-constrained attribute-embedded graph grammar for generating open capillary structures
 
-Start with `README_DATA.md` in the Zenodo deposit to locate the data. `FILE_CATALOG.csv` lists all archived files, and `FIGURE_DATA_MAP.csv` connects article figures and tables to their supporting materials. The five extended geometries and their individual outputs are in `Source_Data/Extended_Geometries/` in the structure-data archive.
+This repository provides the PC-AEGG implementation, case configurations and analysis scripts accompanying our study. The associated dataset, including structural models, experimental measurements, micro-CT data, figures and videos, is publicly available on Zenodo (https://doi.org/10.5281/zenodo.23696832).
+
+The Zenodo dataset includes the input data and analysis outputs required to support the study. Start with `README_DATA.md` for an overview of the dataset organization, sample identifiers, physical units and code usage. `FILE_CATALOG.csv` lists all archived files, and `FIGURE_DATA_MAP.csv` links article figures and tables to their supporting data.
+
+The structure data cover the representative structure, five extended geometries, the organic-phase case, the 35 mm computational case and the ablation groups. The five extended geometries and their individual outputs are located in `Source_Data/Extended_Geometries/` in the Zenodo dataset.
+
+This GitHub repository and the accompanying Zenodo dataset are publicly accessible. Together, they provide the code, data and documentation supporting the study.
 
 ## Environment and project layout
 
